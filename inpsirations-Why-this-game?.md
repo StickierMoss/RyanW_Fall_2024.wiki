@@ -1,1 +1,4 @@
---
+The inspiration for this game came about after we decided to attempt to create a video game for our final project within our ECE287 course. We wanted to challenge ourselves and create something similar to the quick and fun computer games of the 2010s with a focus on platforming and a changing environment. Some major games that inspired us to create something of our own in Verilog were Super Meat Boy, Fire Boy and Water Girl, The Fancy Pants Adventures Series, and other games of similar environments like the Super Mario Series.
+
+
+We also wanted to create a platformer to test our abilities to create different mechanics that would be updated or modified as the game progressed to learn how best to implement a system that was stable enough for us to build upon but also allowed for dynamic changes.
